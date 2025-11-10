@@ -1,6 +1,4 @@
 # Mathnasium Attendance Predictor
-# WIll Update with new data and play around
-# with idea of having forecast model for each day seperately
 
 This project analyzes and forecasts weekly student attendance for Mathnasium of Mount Airy using Python Linear Regression models.
 
@@ -16,3 +14,4 @@ This project analyzes and forecasts weekly student attendance for Mathnasium of 
 - Matplotlib
 - Scikit-Learn
 - NumPy
+
